@@ -1,0 +1,134 @@
+{
+  "seo": {
+    "title": "Iago da Silva Cruz | Mapa de Carreira Front-End",
+    "description": "Mapa de carreira de Iago da Silva Cruz com foco em Front-End, UX/UI Design, acessibilidade e performance.",
+    "author": "Iago da Silva Cruz",
+    "canonicalUrl": "https://portfolio-iago.dev"
+  },
+  "profile": {
+    "name": "Iago da Silva Cruz",
+    "headline": "Desenvolvedor Front-End | UX/UI Designer | React.js • JavaScript • Figma",
+    "photo": "assets/images/profile.jpeg",
+    "photoAlt": "Foto profissional de Iago da Silva Cruz",
+    "summary": "Sou Desenvolvedor Front-End com foco em UX/UI Design, acessibilidade e performance. Tenho formação em Comunicação Visual e Game Design, unindo criatividade, design e desenvolvimento para criar experiências digitais modernas e intuitivas. Atualmente busco evoluir minha carreira atuando no desenvolvimento de interfaces web responsivas, acessíveis e centradas no usuário.",
+    "cvUrl": "assets/docs/curriculoiago.pdf"
+  },
+  "contacts": [
+    {
+      "label": "github.com/iagocruz2005-arch",
+      "url": "https://github.com/iagocruz2005-arch"
+    },
+    {
+      "label": "linkedin.com/in/iagocruz",
+      "url": "https://www.linkedin.com/in/iagocruz"
+    }
+
+  ],
+  "careerSteps": [
+    {
+      "title": "Front-End Developer Júnior",
+      "description": "Consolidar conhecimentos em HTML, CSS, JavaScript e React, desenvolvendo interfaces modernas com foco em responsividade, acessibilidade e experiência do usuário.",
+      "softSkills": [
+        "Comunicação visual e criatividade aplicada ao desenvolvimento.",
+        "Organização e aprendizado contínuo.",
+        "Empatia para entender necessidades do usuário."
+      ],
+      "roadmap": [
+        "HTML Semântico",
+        "CSS Responsivo",
+        "JavaScript Moderno",
+        "React.js",
+        "Git e GitHub",
+        "Acessibilidade Web"
+      ]
+    },
+    {
+      "title": "UX/UI Front-End Developer",
+      "description": "Atuar unindo desenvolvimento Front-End e UX/UI Design, criando interfaces intuitivas, protótipos e experiências digitais de alta qualidade.",
+      "softSkills": [
+        "Pensamento centrado no usuário.",
+        "Colaboração entre design e desenvolvimento.",
+        "Capacidade de transformar ideias em interfaces funcionais."
+      ],
+      "roadmap": [
+        "Figma Avançado",
+        "Design Systems",
+        "React Avançado",
+        "Animações e Microinterações",
+        "Performance Web",
+        "UI Acessível"
+      ]
+    },
+    {
+      "title": "Especialista Front-End & UX",
+      "description": "Liderar projetos digitais focados em experiência do usuário, acessibilidade, performance e arquitetura Front-End moderna.",
+      "softSkills": [
+        "Liderança criativa.",
+        "Visão estratégica de produto.",
+        "Mentoria e colaboração em equipe."
+      ],
+      "roadmap": [
+        "Next.js",
+        "Arquitetura Front-End",
+        "Testes Automatizados",
+        "Design Estratégico",
+        "SEO Técnico",
+        "Performance Avançada"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Front-End",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 90
+        },
+        {
+          "name": "React.js",
+          "level": 80
+        },
+        {
+          "name": "Acessibilidade Web",
+          "level": 75
+        }
+      ]
+    },
+    {
+      "title": "UX/UI Design",
+      "skills": [
+        {
+          "name": "Figma",
+          "level": 85
+        },
+        {
+          "name": "Design de Interface",
+          "level": 88
+        },
+        {
+          "name": "Experiência do Usuário",
+          "level": 84
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Git e GitHub",
+    "UI Design",
+    "Design Responsivo",
+    "Comunicação",
+    "Design Systems",
+    "Prototipagem",
+    "Node.js",
+    "Ilustração Digital"
+  ],
+  "languages": [
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Inglês"
+    }
+  ]
+}
